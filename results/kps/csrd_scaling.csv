@@ -1,0 +1,8 @@
+component,mean_per_step,sd_per_step,divisor_d,divisor_rule,mean_x10,mean_x12,steps
+E,632.8,179.8445,53.0,"d = mean / |L| (2 significant digits), |L| = 12: X / (|L| d) has mean 1",555.4781,710.122,14400
+W,8892.3086,5635.447,740.0,"d = mean / |L| (2 significant digits), |L| = 12: X / (|L| d) has mean 1",7108.6746,10675.9426,14400
+Q,74.487,25.0664,6.2,"d = mean / |L| (2 significant digits), |L| = 12: X / (|L| d) has mean 1",64.0925,84.8815,14400
+N_start,1.8135,2.9996,0.15,"d = mean / |L| (2 significant digits), |L| = 12: X / (|L| d) has mean 1",1.894,1.7331,14400
+N_stop,1.9703,2.4607,0.16,"d = mean / |L| (2 significant digits), |L| = 12: X / (|L| d) has mean 1",2.0471,1.8935,14400
+N_start_h,1.5437,2.344,0.13,"d = mean / |L| (2 significant digits), |L| = 12: X / (|L| d) has mean 1",1.5929,1.4944,14400
+N_stop_h,1.7369,2.1448,0.14,"d = mean / |L| (2 significant digits), |L| = 12: X / (|L| d) has mean 1",1.7836,1.6901,14400

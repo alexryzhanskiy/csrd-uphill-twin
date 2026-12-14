@@ -1,0 +1,442 @@
+{
+ "net_source": "twin\\uphill.net.xml",
+ "net_sha256": "4fd8e5aaf0ae7b3c166b3764d070c38ab6aa905e3976eb633663989370a19694",
+ "maps": {
+  "prybuzka_a3tr10": {
+   "set": "train",
+   "load": "x10",
+   "files": [
+    {
+     "file": "routes/gen_1.rou.xml",
+     "source": "demand/train/x10/train_x10_s8001.rou.xml",
+     "sha256": "5274da255e39ca823c2611699dcf61d031e5ae33392b7c1e91a740d7dca2c72c"
+    },
+    {
+     "file": "routes/gen_1_r02_s8002.rou.xml",
+     "source": "demand/train/x10/train_x10_s8002.rou.xml",
+     "sha256": "05f56745fbb60d5c8aa1a67fc9dd3bc02dbfb2ec2c4451120c11e5bcb9b64f78"
+    },
+    {
+     "file": "routes/gen_1_r03_s8003.rou.xml",
+     "source": "demand/train/x10/train_x10_s8003.rou.xml",
+     "sha256": "83365521bb6c6d747d8e053f2397fc590ff49eadc05a8ff20a2079385e861e92"
+    },
+    {
+     "file": "routes/gen_1_r04_s8004.rou.xml",
+     "source": "demand/train/x10/train_x10_s8004.rou.xml",
+     "sha256": "852a714627fdab5faec39b40a2a0b407da801219149b467598be60c0c66775b2"
+    },
+    {
+     "file": "routes/gen_1_r05_s8005.rou.xml",
+     "source": "demand/train/x10/train_x10_s8005.rou.xml",
+     "sha256": "91dd3632bc7ec41f90cdad7acd634f98029084056a332fa8ac8b26fe3dedb219"
+    },
+    {
+     "file": "routes/gen_1_r06_s8006.rou.xml",
+     "source": "demand/train/x10/train_x10_s8006.rou.xml",
+     "sha256": "b0db280464733024d4f1031be6585aa5973d9990c0f6bc785b5c9a4bc95f16b8"
+    },
+    {
+     "file": "routes/gen_1_r07_s8007.rou.xml",
+     "source": "demand/train/x10/train_x10_s8007.rou.xml",
+     "sha256": "3404fccb520f34fe3d3f7c769283e5118037e41b56205ede72a2a0640dcb9f39"
+    },
+    {
+     "file": "routes/gen_1_r08_s8008.rou.xml",
+     "source": "demand/train/x10/train_x10_s8008.rou.xml",
+     "sha256": "e28b5e84b62e17db609a764b7bd56b1cd7058ad7dbd104e89544efd281031fbb"
+    },
+    {
+     "file": "routes/gen_1_r09_s8009.rou.xml",
+     "source": "demand/train/x10/train_x10_s8009.rou.xml",
+     "sha256": "7c02fe5ae7b6f15836fbc66cec2a22dd4dd734c9d84df4afda7276e56f9b5230"
+    },
+    {
+     "file": "routes/gen_1_r10_s8010.rou.xml",
+     "source": "demand/train/x10/train_x10_s8010.rou.xml",
+     "sha256": "bb47a29d285fb53d4f9ce465599217c2c925d79d1d4e38417d0ca21ab64e6c2c"
+    },
+    {
+     "file": "routes/gen_1_r11_s8011.rou.xml",
+     "source": "demand/train/x10/train_x10_s8011.rou.xml",
+     "sha256": "88e3e119a3b94a1527fcd8ba743c8a4c47926e0a55e4f24fec1a6a1877228d60"
+    },
+    {
+     "file": "routes/gen_1_r12_s8012.rou.xml",
+     "source": "demand/train/x10/train_x10_s8012.rou.xml",
+     "sha256": "8ec077546096b072816edc414f49a97dd49a7e2704fe6624471c092c772eab37"
+    },
+    {
+     "file": "routes/gen_1_r13_s8013.rou.xml",
+     "source": "demand/train/x10/train_x10_s8013.rou.xml",
+     "sha256": "b71214bb463a571804f658228b4d75c52b8742da7d256319a06bb2a60b326ff6"
+    },
+    {
+     "file": "routes/gen_1_r14_s8014.rou.xml",
+     "source": "demand/train/x10/train_x10_s8014.rou.xml",
+     "sha256": "21b62f33a49c894fef103e01a97d248f948f8d5e27d5968740704598e8eaf897"
+    },
+    {
+     "file": "routes/gen_1_r15_s8015.rou.xml",
+     "source": "demand/train/x10/train_x10_s8015.rou.xml",
+     "sha256": "5414066ab29cdd7180e7b03c8c809a46cde5f45fc1c4f5581ef9754529bb48db"
+    },
+    {
+     "file": "routes/gen_1_r16_s8016.rou.xml",
+     "source": "demand/train/x10/train_x10_s8016.rou.xml",
+     "sha256": "2109cd6e39d715a9a31e32e502a30a6ed5c8e4afa98d5fca5acc284c5d1eeac7"
+    },
+    {
+     "file": "routes/gen_1_r17_s8017.rou.xml",
+     "source": "demand/train/x10/train_x10_s8017.rou.xml",
+     "sha256": "80f00f550620562d3657b45ea9da1aa677c472476d68dc247f1152f7bfae43b3"
+    },
+    {
+     "file": "routes/gen_1_r18_s8018.rou.xml",
+     "source": "demand/train/x10/train_x10_s8018.rou.xml",
+     "sha256": "9c5eaa69075a55076962db5b4909db4f3c1ae01a21c88f7a6ccbdf1070474786"
+    },
+    {
+     "file": "routes/gen_1_r19_s8019.rou.xml",
+     "source": "demand/train/x10/train_x10_s8019.rou.xml",
+     "sha256": "c9e676c536c97601f06fa1d995d9d9b63534e7e9ca9180a2396722a832104540"
+    },
+    {
+     "file": "routes/gen_1_r20_s8020.rou.xml",
+     "source": "demand/train/x10/train_x10_s8020.rou.xml",
+     "sha256": "afa493852c704c8b48833d52459731f0a25d1974cd84fac8de1bb628357ba772"
+    }
+   ]
+  },
+  "prybuzka_a3tr12": {
+   "set": "train",
+   "load": "x12",
+   "files": [
+    {
+     "file": "routes/gen_1.rou.xml",
+     "source": "demand/train/x12/train_x12_s8101.rou.xml",
+     "sha256": "7015bb1b79d7aeaec406b911e5793dcffcb0bdfe296fed21f0caee6de073f34f"
+    },
+    {
+     "file": "routes/gen_1_r02_s8102.rou.xml",
+     "source": "demand/train/x12/train_x12_s8102.rou.xml",
+     "sha256": "f721b1b3307c38dca13ad077430e56efdf02e04f94119e05645347c313a99040"
+    },
+    {
+     "file": "routes/gen_1_r03_s8103.rou.xml",
+     "source": "demand/train/x12/train_x12_s8103.rou.xml",
+     "sha256": "4a03233ef9201be898dfa03c06065ed0b487efdbb2836a1b602ff064ea6f7aaa"
+    },
+    {
+     "file": "routes/gen_1_r04_s8104.rou.xml",
+     "source": "demand/train/x12/train_x12_s8104.rou.xml",
+     "sha256": "16833e7ca604ed531ecbc60854c2e102d3eb292ae17dfccae35a3a5907bb943e"
+    },
+    {
+     "file": "routes/gen_1_r05_s8105.rou.xml",
+     "source": "demand/train/x12/train_x12_s8105.rou.xml",
+     "sha256": "6bb6c713388bbb51f5284a38001a22a5b7eadaff74cac7fc427ed79e321dbd17"
+    },
+    {
+     "file": "routes/gen_1_r06_s8106.rou.xml",
+     "source": "demand/train/x12/train_x12_s8106.rou.xml",
+     "sha256": "a68e56adb8a45af8209567edbefb6c00532fd140d82d855b43d6a0d9332c5e40"
+    },
+    {
+     "file": "routes/gen_1_r07_s8107.rou.xml",
+     "source": "demand/train/x12/train_x12_s8107.rou.xml",
+     "sha256": "d8baa96559056eaa2a1c7b27911ab8b04165ce6e3de2cf193f7800d4fbb74a4c"
+    },
+    {
+     "file": "routes/gen_1_r08_s8108.rou.xml",
+     "source": "demand/train/x12/train_x12_s8108.rou.xml",
+     "sha256": "d0f6c110366a781ae142a2f962e44c99db9149a8dbdaa63a31b58db648b4d24a"
+    },
+    {
+     "file": "routes/gen_1_r09_s8109.rou.xml",
+     "source": "demand/train/x12/train_x12_s8109.rou.xml",
+     "sha256": "dcd42021a4b388c179656589ccb33233787032e9e95fa5f3d2c715ff37e6cdbd"
+    },
+    {
+     "file": "routes/gen_1_r10_s8110.rou.xml",
+     "source": "demand/train/x12/train_x12_s8110.rou.xml",
+     "sha256": "00418c0e3a3e3275a768a68020d23bb397af2f371e666018bd9346cd57465d9a"
+    },
+    {
+     "file": "routes/gen_1_r11_s8111.rou.xml",
+     "source": "demand/train/x12/train_x12_s8111.rou.xml",
+     "sha256": "850b67cb0a5809a67c45a7e25ef3e0015e3fe60b313d82331fc40f821833392a"
+    },
+    {
+     "file": "routes/gen_1_r12_s8112.rou.xml",
+     "source": "demand/train/x12/train_x12_s8112.rou.xml",
+     "sha256": "e0fe21469d58981dea9ce61f413a6dbfa7489a9b2614eab56a9e711ba8be3c0a"
+    },
+    {
+     "file": "routes/gen_1_r13_s8113.rou.xml",
+     "source": "demand/train/x12/train_x12_s8113.rou.xml",
+     "sha256": "580de51869390ea565001b8490820603ae59828fa9d383685502bf0066d95fac"
+    },
+    {
+     "file": "routes/gen_1_r14_s8114.rou.xml",
+     "source": "demand/train/x12/train_x12_s8114.rou.xml",
+     "sha256": "16c3446dc9a4eac5a48ef201fd284f6e701805dd96aae383851d0c655eda3d87"
+    },
+    {
+     "file": "routes/gen_1_r15_s8115.rou.xml",
+     "source": "demand/train/x12/train_x12_s8115.rou.xml",
+     "sha256": "61e307c73d537e43cd4c0f1bb0512ba7896499646acb72eb15dc5450d7bc4f9a"
+    },
+    {
+     "file": "routes/gen_1_r16_s8116.rou.xml",
+     "source": "demand/train/x12/train_x12_s8116.rou.xml",
+     "sha256": "4589d8a6267f7757449b895dbd95c94c56756148eb1058c3b89fb2fcba1ab34f"
+    },
+    {
+     "file": "routes/gen_1_r17_s8117.rou.xml",
+     "source": "demand/train/x12/train_x12_s8117.rou.xml",
+     "sha256": "501dd10305cdaa0913151a92330344c336568deb7a7ade640458d63943d566dc"
+    },
+    {
+     "file": "routes/gen_1_r18_s8118.rou.xml",
+     "source": "demand/train/x12/train_x12_s8118.rou.xml",
+     "sha256": "b79d34d12b3e458e0df1ab4d7e1126ad3ebf56ac527d370192e59878ab02039c"
+    },
+    {
+     "file": "routes/gen_1_r19_s8119.rou.xml",
+     "source": "demand/train/x12/train_x12_s8119.rou.xml",
+     "sha256": "96ceca493957dd96fc5d982ac887d57aa1d3caf3f534b351459b75a463f83cb5"
+    },
+    {
+     "file": "routes/gen_1_r20_s8120.rou.xml",
+     "source": "demand/train/x12/train_x12_s8120.rou.xml",
+     "sha256": "5377cebcb1d9974e592a00144ff3dcdd7f47215aa2ef5d30e3da5862eca81d81"
+    }
+   ]
+  },
+  "prybuzka_a3va10": {
+   "set": "validation",
+   "load": "x10",
+   "files": [
+    {
+     "file": "routes/gen_1.rou.xml",
+     "source": "demand/validation/x10/validation_x10_s8201.rou.xml",
+     "sha256": "729e01b2fc7e3f90102f605ba31bc1582c66996dc36720080a627f48e9be4575"
+    },
+    {
+     "file": "routes/gen_1_r02_s8202.rou.xml",
+     "source": "demand/validation/x10/validation_x10_s8202.rou.xml",
+     "sha256": "d67df187463dd8a4507b35e80953e7189d98979c71adc0b52c295b447bd52d0f"
+    },
+    {
+     "file": "routes/gen_1_r03_s8203.rou.xml",
+     "source": "demand/validation/x10/validation_x10_s8203.rou.xml",
+     "sha256": "80508194b4b4eb619698c7a978dd4ed4688a52a2e06752d9700290f087981cf8"
+    },
+    {
+     "file": "routes/gen_1_r04_s8204.rou.xml",
+     "source": "demand/validation/x10/validation_x10_s8204.rou.xml",
+     "sha256": "b3214aaaeee1011592d306a9ad27843e4fcc49d391d7f533c65b7f9838c5fc0c"
+    },
+    {
+     "file": "routes/gen_1_r05_s8205.rou.xml",
+     "source": "demand/validation/x10/validation_x10_s8205.rou.xml",
+     "sha256": "c61abc99af432b73951b07d18c4922c99ba577109175eb6a1968e1b5424e8dad"
+    },
+    {
+     "file": "routes/gen_1_r06_s8206.rou.xml",
+     "source": "demand/validation/x10/validation_x10_s8206.rou.xml",
+     "sha256": "21c3fd2005b94d8fa377460410a194f9eb2bbb221278400a288074156d467a11"
+    },
+    {
+     "file": "routes/gen_1_r07_s8207.rou.xml",
+     "source": "demand/validation/x10/validation_x10_s8207.rou.xml",
+     "sha256": "e9a18889a947802ecaa621a445be2ced8a7a204da5eacf3b70539aa611f79feb"
+    },
+    {
+     "file": "routes/gen_1_r08_s8208.rou.xml",
+     "source": "demand/validation/x10/validation_x10_s8208.rou.xml",
+     "sha256": "ff95255a48eb16f89c39cfdd7fd1848a0e445bbac34abf6837dc62e9e71ee912"
+    },
+    {
+     "file": "routes/gen_1_r09_s8209.rou.xml",
+     "source": "demand/validation/x10/validation_x10_s8209.rou.xml",
+     "sha256": "4f662682806a4eef07d89343eaee8340f48e2b82fc91d53c2ba76fd3aa355ac4"
+    },
+    {
+     "file": "routes/gen_1_r10_s8210.rou.xml",
+     "source": "demand/validation/x10/validation_x10_s8210.rou.xml",
+     "sha256": "ab2a42836e56fa8af836df3f56a8aba2fb6c86eebb2cc627426b639712d55840"
+    }
+   ]
+  },
+  "prybuzka_a3va12": {
+   "set": "validation",
+   "load": "x12",
+   "files": [
+    {
+     "file": "routes/gen_1.rou.xml",
+     "source": "demand/validation/x12/validation_x12_s8301.rou.xml",
+     "sha256": "50ed7e047173d77fab6f3b04c0c38c94cc8cb3ff910ccf75aa818c8c53b1c52c"
+    },
+    {
+     "file": "routes/gen_1_r02_s8302.rou.xml",
+     "source": "demand/validation/x12/validation_x12_s8302.rou.xml",
+     "sha256": "3f583d7a6316dffa64bb90f00cefbf6eebf918b61facc7890201050461132941"
+    },
+    {
+     "file": "routes/gen_1_r03_s8303.rou.xml",
+     "source": "demand/validation/x12/validation_x12_s8303.rou.xml",
+     "sha256": "6b3a2958cda4d1d32ce1fafba886bccbc7adbe33ce4960646169cfc08aadd391"
+    },
+    {
+     "file": "routes/gen_1_r04_s8304.rou.xml",
+     "source": "demand/validation/x12/validation_x12_s8304.rou.xml",
+     "sha256": "39610a04ab8f447af3ee883e6cf3fb6fbe9cbc854ed71efacb6fa1aad73f2657"
+    },
+    {
+     "file": "routes/gen_1_r05_s8305.rou.xml",
+     "source": "demand/validation/x12/validation_x12_s8305.rou.xml",
+     "sha256": "1767af3c0f313bbd11776d109658e985c9a34fe7f3ae358fc44882c8f4e14dff"
+    },
+    {
+     "file": "routes/gen_1_r06_s8306.rou.xml",
+     "source": "demand/validation/x12/validation_x12_s8306.rou.xml",
+     "sha256": "d06a377a17775a78c81c192dbac07350410ffa3a8249e937d2ba19412c2fa614"
+    },
+    {
+     "file": "routes/gen_1_r07_s8307.rou.xml",
+     "source": "demand/validation/x12/validation_x12_s8307.rou.xml",
+     "sha256": "4c9ffd6273e6c5ddfc4df34200e0ed73d55d8dc5264d6d07f8a94ecb15e3e1fb"
+    },
+    {
+     "file": "routes/gen_1_r08_s8308.rou.xml",
+     "source": "demand/validation/x12/validation_x12_s8308.rou.xml",
+     "sha256": "fb029e9c500863405f222c518c067b554624c6f39bb58b2696ba3b62c51c72df"
+    },
+    {
+     "file": "routes/gen_1_r09_s8309.rou.xml",
+     "source": "demand/validation/x12/validation_x12_s8309.rou.xml",
+     "sha256": "63e35ce8d4c1c6d2c5ce22adb614bf7868773c5fdc00966ed297bc6bfa9267f0"
+    },
+    {
+     "file": "routes/gen_1_r10_s8310.rou.xml",
+     "source": "demand/validation/x12/validation_x12_s8310.rou.xml",
+     "sha256": "56f0d1a073a435f61db274268a6e77d412ce95ed368d574843fd2ff36b25ded6"
+    }
+   ]
+  },
+  "prybuzka_a3te10": {
+   "set": "test",
+   "load": "x10",
+   "files": [
+    {
+     "file": "routes/gen_1.rou.xml",
+     "source": "demand/test/x10/test_x10_s8401.rou.xml",
+     "sha256": "0196999a45d9da13e09bf46feef9113dc062537fabff470427bfd9943492d7b0"
+    },
+    {
+     "file": "routes/gen_1_r02_s8402.rou.xml",
+     "source": "demand/test/x10/test_x10_s8402.rou.xml",
+     "sha256": "c75699d49aec9e94854b6e3bf2ce453a82ec1cdeb624ca337e47e61f490c347f"
+    },
+    {
+     "file": "routes/gen_1_r03_s8403.rou.xml",
+     "source": "demand/test/x10/test_x10_s8403.rou.xml",
+     "sha256": "1962485a9b4ad603e926ebc5d32cfa96fba309f46e6d4179fd06a74a5c6db3f1"
+    },
+    {
+     "file": "routes/gen_1_r04_s8404.rou.xml",
+     "source": "demand/test/x10/test_x10_s8404.rou.xml",
+     "sha256": "893296cf86a466e30839710425676d0412f9ad32a59cc559bbe9a21f4a88060a"
+    },
+    {
+     "file": "routes/gen_1_r05_s8405.rou.xml",
+     "source": "demand/test/x10/test_x10_s8405.rou.xml",
+     "sha256": "98a3b9d3b8620d4a2ac6cc4dda8ae8182d39302fa0d841ac4581313a33cd611b"
+    },
+    {
+     "file": "routes/gen_1_r06_s8406.rou.xml",
+     "source": "demand/test/x10/test_x10_s8406.rou.xml",
+     "sha256": "906b1b3a4ae9d0e7dc62d3094a1a3be0fd20c4c786febe27d78f6fa472428517"
+    },
+    {
+     "file": "routes/gen_1_r07_s8407.rou.xml",
+     "source": "demand/test/x10/test_x10_s8407.rou.xml",
+     "sha256": "1446b66392a2c2339e0daa07abfbcd66287621c605a2b7083d85947debab9c2d"
+    },
+    {
+     "file": "routes/gen_1_r08_s8408.rou.xml",
+     "source": "demand/test/x10/test_x10_s8408.rou.xml",
+     "sha256": "2766d5dd7a33c4aa61727a987f41c037edbbfa334f97986e919cb2a682751523"
+    },
+    {
+     "file": "routes/gen_1_r09_s8409.rou.xml",
+     "source": "demand/test/x10/test_x10_s8409.rou.xml",
+     "sha256": "8dc802d79a6a151599f2e98844247be05cd757b24b250b11e0021d0fd4ecd467"
+    },
+    {
+     "file": "routes/gen_1_r10_s8410.rou.xml",
+     "source": "demand/test/x10/test_x10_s8410.rou.xml",
+     "sha256": "c67da0a73bacd1adaa1f090ff3f1006e861606e826a5a2b0552d7494c7d4c35d"
+    }
+   ]
+  },
+  "prybuzka_a3te12": {
+   "set": "test",
+   "load": "x12",
+   "files": [
+    {
+     "file": "routes/gen_1.rou.xml",
+     "source": "demand/test/x12/test_x12_s8501.rou.xml",
+     "sha256": "e758df648fb64b5dd1e57f11d76bae454848169ce0c083061533bac3c3082722"
+    },
+    {
+     "file": "routes/gen_1_r02_s8502.rou.xml",
+     "source": "demand/test/x12/test_x12_s8502.rou.xml",
+     "sha256": "f834bfb02ff98680c7ff9f9730c80a625eb0ab3f85c5d42ddc321682738e0f24"
+    },
+    {
+     "file": "routes/gen_1_r03_s8503.rou.xml",
+     "source": "demand/test/x12/test_x12_s8503.rou.xml",
+     "sha256": "df77f8b734c58b263261132898cda8acb5201c5af297c1f543ccb3484b1bb1b8"
+    },
+    {
+     "file": "routes/gen_1_r04_s8504.rou.xml",
+     "source": "demand/test/x12/test_x12_s8504.rou.xml",
+     "sha256": "cd6f2ea840cd0e0257a6be3a428546da591cf1613469f1a961d5e464bc14aedb"
+    },
+    {
+     "file": "routes/gen_1_r05_s8505.rou.xml",
+     "source": "demand/test/x12/test_x12_s8505.rou.xml",
+     "sha256": "3aeb906915429d403f64fa72c7117b5a67e4dd934b84f7eef93d16d727abafd1"
+    },
+    {
+     "file": "routes/gen_1_r06_s8506.rou.xml",
+     "source": "demand/test/x12/test_x12_s8506.rou.xml",
+     "sha256": "641a9f991dfc86697ecad5eee4c268c4308f2bb721b539b209b1c7cddf4df9ee"
+    },
+    {
+     "file": "routes/gen_1_r07_s8507.rou.xml",
+     "source": "demand/test/x12/test_x12_s8507.rou.xml",
+     "sha256": "f1f423846cfde6eb4e98b4d171ee18061aee9b6a1ebbc52416946061a264f3a8"
+    },
+    {
+     "file": "routes/gen_1_r08_s8508.rou.xml",
+     "source": "demand/test/x12/test_x12_s8508.rou.xml",
+     "sha256": "f292bbb01bfdf5c0de73a434f30a0cd2a6126e9ed2ddc2b03937bc0b895d933a"
+    },
+    {
+     "file": "routes/gen_1_r09_s8509.rou.xml",
+     "source": "demand/test/x12/test_x12_s8509.rou.xml",
+     "sha256": "c5391cc495a7f9ce84bf4e1b25295526318289fbebefc3ead76e7092bb8086c7"
+    },
+    {
+     "file": "routes/gen_1_r10_s8510.rou.xml",
+     "source": "demand/test/x12/test_x12_s8510.rou.xml",
+     "sha256": "a8dce85bc9e6285c1c0fe11ba2b7ab1b784a248633fd43a880e273521f973bdc"
+    }
+   ]
+  }
+ }
+}

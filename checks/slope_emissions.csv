@@ -1,0 +1,5 @@
+vehicle_type,emission_class,co2_flat_g,co2_uphill_g,increase_pct,duration_flat_s,duration_uphill_s,sumo_version
+car_HBEFA4,HBEFA4/PC_petrol_Euro-4,134.0,187.2,39.8,52.0,52.0,Eclipse SUMO sumo 1.26.0
+truck_HBEFA4,HBEFA4/RT_gt7_5-12t_Euro-IV_EGR,389.4,616.4,58.3,57.0,57.0,Eclipse SUMO sumo 1.26.0
+truck_HBEFA3,HBEFA3/HDV_D_EU4,859.3,1211.5,41.0,58.0,58.0,Eclipse SUMO sumo 1.26.0
+sumo_default,SUMO default,126.5,179.4,41.9,53.0,53.0,Eclipse SUMO sumo 1.26.0

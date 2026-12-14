@@ -1,0 +1,1442 @@
+{
+ "train/x10/train_x10_s8001.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8001
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8001.rou.xml --seed 8001",
+  "raw_sha256": "d19b56e45e2289ae22bc57984618705d5ba9cc4f0859e134d6e05000a9306939",
+  "sha256": "5274da255e39ca823c2611699dcf61d031e5ae33392b7c1e91a740d7dca2c72c",
+  "created_utc": "2026-12-07T23:25:58Z"
+ },
+ "train/x10/train_x10_s8002.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8002
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8002.rou.xml --seed 8002",
+  "raw_sha256": "7715fdeec80675d6a078fc3ea5f001f146c512673e12305db0367a90a80e70a7",
+  "sha256": "05f56745fbb60d5c8aa1a67fc9dd3bc02dbfb2ec2c4451120c11e5bcb9b64f78",
+  "created_utc": "2026-12-07T23:25:58Z"
+ },
+ "train/x10/train_x10_s8003.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8003
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8003.rou.xml --seed 8003",
+  "raw_sha256": "bee918ac49f377288fc2daec3da29edf4fdb00383fe0c3e2b4324714022b2f38",
+  "sha256": "83365521bb6c6d747d8e053f2397fc590ff49eadc05a8ff20a2079385e861e92",
+  "created_utc": "2026-12-07T23:25:59Z"
+ },
+ "train/x10/train_x10_s8004.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8004
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8004.rou.xml --seed 8004",
+  "raw_sha256": "d1a3b6eb4270f3e09cfc6316e83159a54ece08d012dc570a1182510da4d0ed9b",
+  "sha256": "852a714627fdab5faec39b40a2a0b407da801219149b467598be60c0c66775b2",
+  "created_utc": "2026-12-07T23:25:59Z"
+ },
+ "train/x10/train_x10_s8005.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8005
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8005.rou.xml --seed 8005",
+  "raw_sha256": "c1deba4f419d90dce334bb37bb2175d38587c0b87698a956766915d57b24ef8c",
+  "sha256": "91dd3632bc7ec41f90cdad7acd634f98029084056a332fa8ac8b26fe3dedb219",
+  "created_utc": "2026-12-07T23:26:00Z"
+ },
+ "train/x10/train_x10_s8006.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8006
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8006.rou.xml --seed 8006",
+  "raw_sha256": "944e1e5affded60a1c8b051a382554a77b61db01b7e6921a02ec0cdc50cbf708",
+  "sha256": "b0db280464733024d4f1031be6585aa5973d9990c0f6bc785b5c9a4bc95f16b8",
+  "created_utc": "2026-12-07T23:26:01Z"
+ },
+ "train/x10/train_x10_s8007.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8007
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8007.rou.xml --seed 8007",
+  "raw_sha256": "6c18acbfb97b8789f825c3596aa5b9e7cb3c3de808d70d34c4571273ab277228",
+  "sha256": "3404fccb520f34fe3d3f7c769283e5118037e41b56205ede72a2a0640dcb9f39",
+  "created_utc": "2026-12-07T23:26:01Z"
+ },
+ "train/x10/train_x10_s8008.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8008
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8008.rou.xml --seed 8008",
+  "raw_sha256": "11ccfc966b513ceeb95ac836945867a123dcc7b761019abf363cd7a12468819e",
+  "sha256": "e28b5e84b62e17db609a764b7bd56b1cd7058ad7dbd104e89544efd281031fbb",
+  "created_utc": "2026-12-07T23:26:02Z"
+ },
+ "train/x10/train_x10_s8009.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8009
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8009.rou.xml --seed 8009",
+  "raw_sha256": "2617419257a38127d28f7574eb64989b7be1075740d6801e7711cfdb3d62094c",
+  "sha256": "7c02fe5ae7b6f15836fbc66cec2a22dd4dd734c9d84df4afda7276e56f9b5230",
+  "created_utc": "2026-12-07T23:26:03Z"
+ },
+ "train/x10/train_x10_s8010.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8010
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8010.rou.xml --seed 8010",
+  "raw_sha256": "91cec95f1f103f9f064925a03c8fbe71fa3a8f4c33429b23d6f68b0e3e2cf540",
+  "sha256": "bb47a29d285fb53d4f9ce465599217c2c925d79d1d4e38417d0ca21ab64e6c2c",
+  "created_utc": "2026-12-07T23:26:03Z"
+ },
+ "train/x10/train_x10_s8011.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8011
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8011.rou.xml --seed 8011",
+  "raw_sha256": "66452db368857a119aac6e1127c6a921522571c6926d1cb45b547fff63eea164",
+  "sha256": "88e3e119a3b94a1527fcd8ba743c8a4c47926e0a55e4f24fec1a6a1877228d60",
+  "created_utc": "2026-12-07T23:26:04Z"
+ },
+ "train/x10/train_x10_s8012.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8012
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8012.rou.xml --seed 8012",
+  "raw_sha256": "27c90b84491ab401a7458983c725f3da7d58f24cabd39e2f6ce0f054b05368be",
+  "sha256": "8ec077546096b072816edc414f49a97dd49a7e2704fe6624471c092c772eab37",
+  "created_utc": "2026-12-07T23:26:04Z"
+ },
+ "train/x10/train_x10_s8013.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8013
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8013.rou.xml --seed 8013",
+  "raw_sha256": "72cd2a063ccd91aebd1fed69231eb93d8d2fd47f133e7fb7caa05697164a419f",
+  "sha256": "b71214bb463a571804f658228b4d75c52b8742da7d256319a06bb2a60b326ff6",
+  "created_utc": "2026-12-07T23:26:05Z"
+ },
+ "train/x10/train_x10_s8014.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8014
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8014.rou.xml --seed 8014",
+  "raw_sha256": "6d74fb6333f2dc78baa31ce77554caaf433e53aa6552572dc4986788ee47c81c",
+  "sha256": "21b62f33a49c894fef103e01a97d248f948f8d5e27d5968740704598e8eaf897",
+  "created_utc": "2026-12-07T23:26:06Z"
+ },
+ "train/x10/train_x10_s8015.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8015
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8015.rou.xml --seed 8015",
+  "raw_sha256": "473c48910cfda2f9cf78a3cfd9e2bbac06b54034be99cf0cc66c2dc148d45d4c",
+  "sha256": "5414066ab29cdd7180e7b03c8c809a46cde5f45fc1c4f5581ef9754529bb48db",
+  "created_utc": "2026-12-07T23:26:06Z"
+ },
+ "train/x10/train_x10_s8016.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8016
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8016.rou.xml --seed 8016",
+  "raw_sha256": "53557c0e25e375a4b1aefde14eeae82889dc5d3dfcd28f8ae78c706586ff3b96",
+  "sha256": "2109cd6e39d715a9a31e32e502a30a6ed5c8e4afa98d5fca5acc284c5d1eeac7",
+  "created_utc": "2026-12-07T23:26:07Z"
+ },
+ "train/x10/train_x10_s8017.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8017
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8017.rou.xml --seed 8017",
+  "raw_sha256": "63323a20f6d9be817a1a4c6960609e08e77e17005da6817d28938c84031adacf",
+  "sha256": "80f00f550620562d3657b45ea9da1aa677c472476d68dc247f1152f7bfae43b3",
+  "created_utc": "2026-12-07T23:26:07Z"
+ },
+ "train/x10/train_x10_s8018.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8018
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8018.rou.xml --seed 8018",
+  "raw_sha256": "f5496fb904fb6c6a9eb06a83c0ce76b8a51109ad2fbe090bf417cef66a06aecd",
+  "sha256": "9c5eaa69075a55076962db5b4909db4f3c1ae01a21c88f7a6ccbdf1070474786",
+  "created_utc": "2026-12-07T23:26:08Z"
+ },
+ "train/x10/train_x10_s8019.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8019
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8019.rou.xml --seed 8019",
+  "raw_sha256": "4ed8e7cbe93f264a1bb8750f830947f1a1de9560d2e3a7187497a68b4d0b3705",
+  "sha256": "c9e676c536c97601f06fa1d995d9d9b63534e7e9ca9180a2396722a832104540",
+  "created_utc": "2026-12-07T23:26:09Z"
+ },
+ "train/x10/train_x10_s8020.rou.xml": {
+  "set": "train",
+  "load": "x10",
+  "seeds": [
+   8020
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x10/train_x10_s8020.rou.xml --seed 8020",
+  "raw_sha256": "d1b0f8365a216aa87886302dc2edcea3092f2a2fa8f500970e040bc99e86d08a",
+  "sha256": "afa493852c704c8b48833d52459731f0a25d1974cd84fac8de1bb628357ba772",
+  "created_utc": "2026-12-07T23:26:09Z"
+ },
+ "train/x12/train_x12_s8101.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8101
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8101.rou.xml --seed 8101",
+  "raw_sha256": "56e2162fb44de22a807fe6814bd4f15391a17a15e4a965e86146b493f96a8205",
+  "sha256": "7015bb1b79d7aeaec406b911e5793dcffcb0bdfe296fed21f0caee6de073f34f",
+  "created_utc": "2026-12-07T23:26:10Z"
+ },
+ "train/x12/train_x12_s8102.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8102
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8102.rou.xml --seed 8102",
+  "raw_sha256": "810a95a128ac49502826da78d3475b7ec01a0cf719f1362a65938c33fcbf67c6",
+  "sha256": "f721b1b3307c38dca13ad077430e56efdf02e04f94119e05645347c313a99040",
+  "created_utc": "2026-12-07T23:26:10Z"
+ },
+ "train/x12/train_x12_s8103.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8103
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8103.rou.xml --seed 8103",
+  "raw_sha256": "8cd6b064b597a9e43b4981b70c2a5c4062b40c7c8c50ed5653243092cdb2ede7",
+  "sha256": "4a03233ef9201be898dfa03c06065ed0b487efdbb2836a1b602ff064ea6f7aaa",
+  "created_utc": "2026-12-07T23:26:11Z"
+ },
+ "train/x12/train_x12_s8104.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8104
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8104.rou.xml --seed 8104",
+  "raw_sha256": "e13f05d723d86f6947c6df885dff254f5202f5df7a755b61f3bfe9fce68e0f2e",
+  "sha256": "16833e7ca604ed531ecbc60854c2e102d3eb292ae17dfccae35a3a5907bb943e",
+  "created_utc": "2026-12-07T23:26:12Z"
+ },
+ "train/x12/train_x12_s8105.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8105
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8105.rou.xml --seed 8105",
+  "raw_sha256": "c4009b7e2365bf7f9d20ecf217f053867b7af1477cd0c27084d9ed6840f93ce8",
+  "sha256": "6bb6c713388bbb51f5284a38001a22a5b7eadaff74cac7fc427ed79e321dbd17",
+  "created_utc": "2026-12-07T23:26:12Z"
+ },
+ "train/x12/train_x12_s8106.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8106
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8106.rou.xml --seed 8106",
+  "raw_sha256": "cc0ba48f4920b3edd478acb07ca5605d723f6a897af0c050441bc1b545713692",
+  "sha256": "a68e56adb8a45af8209567edbefb6c00532fd140d82d855b43d6a0d9332c5e40",
+  "created_utc": "2026-12-07T23:26:13Z"
+ },
+ "train/x12/train_x12_s8107.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8107
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8107.rou.xml --seed 8107",
+  "raw_sha256": "108cd6f962f9eefa0240aeff0c80e455d159b7049842c177d9d4cb9da3827438",
+  "sha256": "d8baa96559056eaa2a1c7b27911ab8b04165ce6e3de2cf193f7800d4fbb74a4c",
+  "created_utc": "2026-12-07T23:26:14Z"
+ },
+ "train/x12/train_x12_s8108.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8108
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8108.rou.xml --seed 8108",
+  "raw_sha256": "5fcfaaa98242251f30d89840bfe0a1fe89fc48f6e9e827d9d2cfa41d6295cca3",
+  "sha256": "d0f6c110366a781ae142a2f962e44c99db9149a8dbdaa63a31b58db648b4d24a",
+  "created_utc": "2026-12-07T23:26:14Z"
+ },
+ "train/x12/train_x12_s8109.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8109
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8109.rou.xml --seed 8109",
+  "raw_sha256": "b11af4a5a97538448a8b05b65ad4b9ca81f6daa0a10b47d18dcda08ff8a39f7f",
+  "sha256": "dcd42021a4b388c179656589ccb33233787032e9e95fa5f3d2c715ff37e6cdbd",
+  "created_utc": "2026-12-07T23:26:15Z"
+ },
+ "train/x12/train_x12_s8110.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8110
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8110.rou.xml --seed 8110",
+  "raw_sha256": "f8e22fc7a2a3cf060d447628debd2f2ca9ef042c1f7f938de622386b44ce2bfc",
+  "sha256": "00418c0e3a3e3275a768a68020d23bb397af2f371e666018bd9346cd57465d9a",
+  "created_utc": "2026-12-07T23:26:16Z"
+ },
+ "train/x12/train_x12_s8111.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8111
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8111.rou.xml --seed 8111",
+  "raw_sha256": "753f73d01439aa113790fadfcd215de62e15e5b79dcfe2b9721ace46c16deff5",
+  "sha256": "850b67cb0a5809a67c45a7e25ef3e0015e3fe60b313d82331fc40f821833392a",
+  "created_utc": "2026-12-07T23:26:16Z"
+ },
+ "train/x12/train_x12_s8112.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8112
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8112.rou.xml --seed 8112",
+  "raw_sha256": "efd47b19ebd383614e49b5cd063e19cff8a3b2c442e841c75889b6c0b63765fa",
+  "sha256": "e0fe21469d58981dea9ce61f413a6dbfa7489a9b2614eab56a9e711ba8be3c0a",
+  "created_utc": "2026-12-07T23:26:17Z"
+ },
+ "train/x12/train_x12_s8113.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8113
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8113.rou.xml --seed 8113",
+  "raw_sha256": "55cab90551d9c10da4ad7156c57d5df8f5bd0a81cd3c67ae2e7f354cf5f08718",
+  "sha256": "580de51869390ea565001b8490820603ae59828fa9d383685502bf0066d95fac",
+  "created_utc": "2026-12-07T23:26:17Z"
+ },
+ "train/x12/train_x12_s8114.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8114
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8114.rou.xml --seed 8114",
+  "raw_sha256": "4dbe9226fceb8b8ec9883fa609f025e190fbff0de6466b7009d775db42e5f4fa",
+  "sha256": "16c3446dc9a4eac5a48ef201fd284f6e701805dd96aae383851d0c655eda3d87",
+  "created_utc": "2026-12-07T23:26:18Z"
+ },
+ "train/x12/train_x12_s8115.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8115
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8115.rou.xml --seed 8115",
+  "raw_sha256": "cc3d69d78e0df7fe4a37d99e958958fbaa69e97a5929170b35e3e31c36ffa77f",
+  "sha256": "61e307c73d537e43cd4c0f1bb0512ba7896499646acb72eb15dc5450d7bc4f9a",
+  "created_utc": "2026-12-07T23:26:19Z"
+ },
+ "train/x12/train_x12_s8116.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8116
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8116.rou.xml --seed 8116",
+  "raw_sha256": "8049e54ad54ebd98f5ee17c4d4747423353cdf9007860f4e1b9095a940dbeb90",
+  "sha256": "4589d8a6267f7757449b895dbd95c94c56756148eb1058c3b89fb2fcba1ab34f",
+  "created_utc": "2026-12-07T23:26:19Z"
+ },
+ "train/x12/train_x12_s8117.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8117
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8117.rou.xml --seed 8117",
+  "raw_sha256": "498b50e2dc650fa2ce3e32668425d931173d43c9098d8b6c0344c232a95b2e40",
+  "sha256": "501dd10305cdaa0913151a92330344c336568deb7a7ade640458d63943d566dc",
+  "created_utc": "2026-12-07T23:26:20Z"
+ },
+ "train/x12/train_x12_s8118.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8118
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8118.rou.xml --seed 8118",
+  "raw_sha256": "4e3b9fe7c1a13b26787dfecd78befa7e7bfb18fb58b7af711b2a4a02a3f73b03",
+  "sha256": "b79d34d12b3e458e0df1ab4d7e1126ad3ebf56ac527d370192e59878ab02039c",
+  "created_utc": "2026-12-07T23:26:21Z"
+ },
+ "train/x12/train_x12_s8119.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8119
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8119.rou.xml --seed 8119",
+  "raw_sha256": "884afa1dc5a330ba94e1ffda170eaecd29322a13c3bc4515250bbea21ea7dc34",
+  "sha256": "96ceca493957dd96fc5d982ac887d57aa1d3caf3f534b351459b75a463f83cb5",
+  "created_utc": "2026-12-07T23:26:21Z"
+ },
+ "train/x12/train_x12_s8120.rou.xml": {
+  "set": "train",
+  "load": "x12",
+  "seeds": [
+   8120
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/train/x12/train_x12_s8120.rou.xml --seed 8120",
+  "raw_sha256": "49e052fb6c1976db9d34b5715215a72f243c8486bba45c904f28cce7f67dc33b",
+  "sha256": "5377cebcb1d9974e592a00144ff3dcdd7f47215aa2ef5d30e3da5862eca81d81",
+  "created_utc": "2026-12-07T23:26:22Z"
+ },
+ "validation/x10/validation_x10_s8201.rou.xml": {
+  "set": "validation",
+  "load": "x10",
+  "seeds": [
+   8201
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x10/validation_x10_s8201.rou.xml --seed 8201",
+  "raw_sha256": "de80169ac0ab3a0db31c48ab4ddec344a0aebcc57262e50409e61833fb40c864",
+  "sha256": "729e01b2fc7e3f90102f605ba31bc1582c66996dc36720080a627f48e9be4575",
+  "created_utc": "2026-12-07T23:26:22Z"
+ },
+ "validation/x10/validation_x10_s8202.rou.xml": {
+  "set": "validation",
+  "load": "x10",
+  "seeds": [
+   8202
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x10/validation_x10_s8202.rou.xml --seed 8202",
+  "raw_sha256": "98feb7c34f65114e541f3bb48ac6e747b7ada546af4de49efd8f8758242d7c56",
+  "sha256": "d67df187463dd8a4507b35e80953e7189d98979c71adc0b52c295b447bd52d0f",
+  "created_utc": "2026-12-07T23:26:23Z"
+ },
+ "validation/x10/validation_x10_s8203.rou.xml": {
+  "set": "validation",
+  "load": "x10",
+  "seeds": [
+   8203
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x10/validation_x10_s8203.rou.xml --seed 8203",
+  "raw_sha256": "5d5f1acfdca9c9de6d7eeb9e3e87d8a941fd6d7f5662a5a54289e81300d0cac0",
+  "sha256": "80508194b4b4eb619698c7a978dd4ed4688a52a2e06752d9700290f087981cf8",
+  "created_utc": "2026-12-07T23:26:24Z"
+ },
+ "validation/x10/validation_x10_s8204.rou.xml": {
+  "set": "validation",
+  "load": "x10",
+  "seeds": [
+   8204
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x10/validation_x10_s8204.rou.xml --seed 8204",
+  "raw_sha256": "b0c1b6b749cbb89cbaf9d693f23d9c2e1ff06f42e2876d7cdeb9511dfa71bcb3",
+  "sha256": "b3214aaaeee1011592d306a9ad27843e4fcc49d391d7f533c65b7f9838c5fc0c",
+  "created_utc": "2026-12-07T23:26:24Z"
+ },
+ "validation/x10/validation_x10_s8205.rou.xml": {
+  "set": "validation",
+  "load": "x10",
+  "seeds": [
+   8205
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x10/validation_x10_s8205.rou.xml --seed 8205",
+  "raw_sha256": "459fb663b91dd7d57336d7de8044444b94bff91782d4e09c38bf140bb4a13f9f",
+  "sha256": "c61abc99af432b73951b07d18c4922c99ba577109175eb6a1968e1b5424e8dad",
+  "created_utc": "2026-12-07T23:26:25Z"
+ },
+ "validation/x10/validation_x10_s8206.rou.xml": {
+  "set": "validation",
+  "load": "x10",
+  "seeds": [
+   8206
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x10/validation_x10_s8206.rou.xml --seed 8206",
+  "raw_sha256": "d09d675fb800cbd9252b9cd80c4911175e9f8bcdd9e41a6c9316f9a95b132b96",
+  "sha256": "21c3fd2005b94d8fa377460410a194f9eb2bbb221278400a288074156d467a11",
+  "created_utc": "2026-12-07T23:26:25Z"
+ },
+ "validation/x10/validation_x10_s8207.rou.xml": {
+  "set": "validation",
+  "load": "x10",
+  "seeds": [
+   8207
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x10/validation_x10_s8207.rou.xml --seed 8207",
+  "raw_sha256": "30c58bed8db19de578a514e9b9e5692d3b844b23c99a8ea7b0e21b9770053195",
+  "sha256": "e9a18889a947802ecaa621a445be2ced8a7a204da5eacf3b70539aa611f79feb",
+  "created_utc": "2026-12-07T23:26:26Z"
+ },
+ "validation/x10/validation_x10_s8208.rou.xml": {
+  "set": "validation",
+  "load": "x10",
+  "seeds": [
+   8208
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x10/validation_x10_s8208.rou.xml --seed 8208",
+  "raw_sha256": "27aacc0e94711adf658ce6b5385ac4f5d533168f625ffd46a314a8fb653ef7d8",
+  "sha256": "ff95255a48eb16f89c39cfdd7fd1848a0e445bbac34abf6837dc62e9e71ee912",
+  "created_utc": "2026-12-07T23:26:27Z"
+ },
+ "validation/x10/validation_x10_s8209.rou.xml": {
+  "set": "validation",
+  "load": "x10",
+  "seeds": [
+   8209
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x10/validation_x10_s8209.rou.xml --seed 8209",
+  "raw_sha256": "24a56db1a0c7f87ffc60b7e0f11f14ec755a76cf71236d68799859b46a035732",
+  "sha256": "4f662682806a4eef07d89343eaee8340f48e2b82fc91d53c2ba76fd3aa355ac4",
+  "created_utc": "2026-12-07T23:26:27Z"
+ },
+ "validation/x10/validation_x10_s8210.rou.xml": {
+  "set": "validation",
+  "load": "x10",
+  "seeds": [
+   8210
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x10/validation_x10_s8210.rou.xml --seed 8210",
+  "raw_sha256": "1a5f96eedeb7b326ad5e6253b8e6208f932c8930fce1b822d061905daea32501",
+  "sha256": "ab2a42836e56fa8af836df3f56a8aba2fb6c86eebb2cc627426b639712d55840",
+  "created_utc": "2026-12-07T23:26:28Z"
+ },
+ "validation/x12/validation_x12_s8301.rou.xml": {
+  "set": "validation",
+  "load": "x12",
+  "seeds": [
+   8301
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x12/validation_x12_s8301.rou.xml --seed 8301",
+  "raw_sha256": "83398c9aa22a83e52a4bb42e0c6bf1222fb3cf1d73fe21bcecde0f690bb9dae6",
+  "sha256": "50ed7e047173d77fab6f3b04c0c38c94cc8cb3ff910ccf75aa818c8c53b1c52c",
+  "created_utc": "2026-12-07T23:26:29Z"
+ },
+ "validation/x12/validation_x12_s8302.rou.xml": {
+  "set": "validation",
+  "load": "x12",
+  "seeds": [
+   8302
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x12/validation_x12_s8302.rou.xml --seed 8302",
+  "raw_sha256": "4dbe24ca9da0b0e4d79eb50acc3b5ff7db2f10ef07e02bd925c73f1974cbc0db",
+  "sha256": "3f583d7a6316dffa64bb90f00cefbf6eebf918b61facc7890201050461132941",
+  "created_utc": "2026-12-07T23:26:29Z"
+ },
+ "validation/x12/validation_x12_s8303.rou.xml": {
+  "set": "validation",
+  "load": "x12",
+  "seeds": [
+   8303
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x12/validation_x12_s8303.rou.xml --seed 8303",
+  "raw_sha256": "c054bd5675af4ac2a28cbd94131477656758be504d16f32b29d87b5f7d544c91",
+  "sha256": "6b3a2958cda4d1d32ce1fafba886bccbc7adbe33ce4960646169cfc08aadd391",
+  "created_utc": "2026-12-07T23:26:30Z"
+ },
+ "validation/x12/validation_x12_s8304.rou.xml": {
+  "set": "validation",
+  "load": "x12",
+  "seeds": [
+   8304
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x12/validation_x12_s8304.rou.xml --seed 8304",
+  "raw_sha256": "c39119cb4765ed7e11a44937d3097d1d8999286787bcd115461b5b35fe4edbf5",
+  "sha256": "39610a04ab8f447af3ee883e6cf3fb6fbe9cbc854ed71efacb6fa1aad73f2657",
+  "created_utc": "2026-12-07T23:26:30Z"
+ },
+ "validation/x12/validation_x12_s8305.rou.xml": {
+  "set": "validation",
+  "load": "x12",
+  "seeds": [
+   8305
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x12/validation_x12_s8305.rou.xml --seed 8305",
+  "raw_sha256": "9dfa3d3e4a1ba270a33b7e6120310fdfe63d482fdcff61994717f0e259d9e564",
+  "sha256": "1767af3c0f313bbd11776d109658e985c9a34fe7f3ae358fc44882c8f4e14dff",
+  "created_utc": "2026-12-07T23:26:31Z"
+ },
+ "validation/x12/validation_x12_s8306.rou.xml": {
+  "set": "validation",
+  "load": "x12",
+  "seeds": [
+   8306
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x12/validation_x12_s8306.rou.xml --seed 8306",
+  "raw_sha256": "0df3f1e1023e7acd5422c184fc753b53117d6d81dcfcc687d135b2c989e2879f",
+  "sha256": "d06a377a17775a78c81c192dbac07350410ffa3a8249e937d2ba19412c2fa614",
+  "created_utc": "2026-12-07T23:26:32Z"
+ },
+ "validation/x12/validation_x12_s8307.rou.xml": {
+  "set": "validation",
+  "load": "x12",
+  "seeds": [
+   8307
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x12/validation_x12_s8307.rou.xml --seed 8307",
+  "raw_sha256": "b6be881c561913b3831b114de07bd348312acd8880d9bd650d63ed08545f4d07",
+  "sha256": "4c9ffd6273e6c5ddfc4df34200e0ed73d55d8dc5264d6d07f8a94ecb15e3e1fb",
+  "created_utc": "2026-12-07T23:26:32Z"
+ },
+ "validation/x12/validation_x12_s8308.rou.xml": {
+  "set": "validation",
+  "load": "x12",
+  "seeds": [
+   8308
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x12/validation_x12_s8308.rou.xml --seed 8308",
+  "raw_sha256": "d21fc8ad007337ca71fcced9641ff508ad17634845b471cb52f0a113f5b13042",
+  "sha256": "fb029e9c500863405f222c518c067b554624c6f39bb58b2696ba3b62c51c72df",
+  "created_utc": "2026-12-07T23:26:33Z"
+ },
+ "validation/x12/validation_x12_s8309.rou.xml": {
+  "set": "validation",
+  "load": "x12",
+  "seeds": [
+   8309
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x12/validation_x12_s8309.rou.xml --seed 8309",
+  "raw_sha256": "3afee4c4f98ab5d5b59dbf8193448ff153b4b692d52a0ef2c82a2ca845c34137",
+  "sha256": "63e35ce8d4c1c6d2c5ce22adb614bf7868773c5fdc00966ed297bc6bfa9267f0",
+  "created_utc": "2026-12-07T23:26:34Z"
+ },
+ "validation/x12/validation_x12_s8310.rou.xml": {
+  "set": "validation",
+  "load": "x12",
+  "seeds": [
+   8310
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/validation/x12/validation_x12_s8310.rou.xml --seed 8310",
+  "raw_sha256": "e93698f0c7d884c7b19cb308b2848f79d67525d4df08ba58c8d5ba8800145f80",
+  "sha256": "56f0d1a073a435f61db274268a6e77d412ce95ed368d574843fd2ff36b25ded6",
+  "created_utc": "2026-12-07T23:26:34Z"
+ },
+ "test/x10/test_x10_s8401.rou.xml": {
+  "set": "test",
+  "load": "x10",
+  "seeds": [
+   8401
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x10/test_x10_s8401.rou.xml --seed 8401",
+  "raw_sha256": "e7d8b643710d8daff460a3221c8c6a07b02e7713de31ac7889790aeb1f34ccc0",
+  "sha256": "0196999a45d9da13e09bf46feef9113dc062537fabff470427bfd9943492d7b0",
+  "created_utc": "2026-12-08T00:36:42Z"
+ },
+ "test/x10/test_x10_s8402.rou.xml": {
+  "set": "test",
+  "load": "x10",
+  "seeds": [
+   8402
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x10/test_x10_s8402.rou.xml --seed 8402",
+  "raw_sha256": "4a8bb913d84826424663c2be66f935ae5d02a3254e93ff2aa6be1d4025b4c538",
+  "sha256": "c75699d49aec9e94854b6e3bf2ce453a82ec1cdeb624ca337e47e61f490c347f",
+  "created_utc": "2026-12-08T00:36:43Z"
+ },
+ "test/x10/test_x10_s8403.rou.xml": {
+  "set": "test",
+  "load": "x10",
+  "seeds": [
+   8403
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x10/test_x10_s8403.rou.xml --seed 8403",
+  "raw_sha256": "6c252ea7dae8691e50f6ce953804eec93dd9fb45e0e50d7b4190cdcd5c288039",
+  "sha256": "1962485a9b4ad603e926ebc5d32cfa96fba309f46e6d4179fd06a74a5c6db3f1",
+  "created_utc": "2026-12-08T00:36:44Z"
+ },
+ "test/x10/test_x10_s8404.rou.xml": {
+  "set": "test",
+  "load": "x10",
+  "seeds": [
+   8404
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x10/test_x10_s8404.rou.xml --seed 8404",
+  "raw_sha256": "fe025a46f1c7e21d4251108d05cd0761488b72b4e069b44f9aabb594a060a9d1",
+  "sha256": "893296cf86a466e30839710425676d0412f9ad32a59cc559bbe9a21f4a88060a",
+  "created_utc": "2026-12-08T00:36:44Z"
+ },
+ "test/x10/test_x10_s8405.rou.xml": {
+  "set": "test",
+  "load": "x10",
+  "seeds": [
+   8405
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x10/test_x10_s8405.rou.xml --seed 8405",
+  "raw_sha256": "7ff91036c01bd680cc9abc786188c4c5a37dd7512a4f1f7153dc909dd70589a7",
+  "sha256": "98a3b9d3b8620d4a2ac6cc4dda8ae8182d39302fa0d841ac4581313a33cd611b",
+  "created_utc": "2026-12-08T00:36:45Z"
+ },
+ "test/x10/test_x10_s8406.rou.xml": {
+  "set": "test",
+  "load": "x10",
+  "seeds": [
+   8406
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x10/test_x10_s8406.rou.xml --seed 8406",
+  "raw_sha256": "9be069448b0e59b77ca43c9d4ff25e0a12e685201ef0735f16fad626d67a0fc3",
+  "sha256": "906b1b3a4ae9d0e7dc62d3094a1a3be0fd20c4c786febe27d78f6fa472428517",
+  "created_utc": "2026-12-08T00:36:46Z"
+ },
+ "test/x10/test_x10_s8407.rou.xml": {
+  "set": "test",
+  "load": "x10",
+  "seeds": [
+   8407
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x10/test_x10_s8407.rou.xml --seed 8407",
+  "raw_sha256": "3ee9fa1420e86fa79ad2342a5a41bf7469b537447f1a40bce98edabab7ec64ea",
+  "sha256": "1446b66392a2c2339e0daa07abfbcd66287621c605a2b7083d85947debab9c2d",
+  "created_utc": "2026-12-08T00:36:46Z"
+ },
+ "test/x10/test_x10_s8408.rou.xml": {
+  "set": "test",
+  "load": "x10",
+  "seeds": [
+   8408
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x10/test_x10_s8408.rou.xml --seed 8408",
+  "raw_sha256": "4a8420f3eb45de138b38dd6c3bf3ad1432893b4428b3900651f0321062b4b05a",
+  "sha256": "2766d5dd7a33c4aa61727a987f41c037edbbfa334f97986e919cb2a682751523",
+  "created_utc": "2026-12-08T00:36:47Z"
+ },
+ "test/x10/test_x10_s8409.rou.xml": {
+  "set": "test",
+  "load": "x10",
+  "seeds": [
+   8409
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x10/test_x10_s8409.rou.xml --seed 8409",
+  "raw_sha256": "5a492892ce6a017ac250cd7ae5ac90f7c4324c2f64d76bc824f7cd5f2290fbd4",
+  "sha256": "8dc802d79a6a151599f2e98844247be05cd757b24b250b11e0021d0fd4ecd467",
+  "created_utc": "2026-12-08T00:36:47Z"
+ },
+ "test/x10/test_x10_s8410.rou.xml": {
+  "set": "test",
+  "load": "x10",
+  "seeds": [
+   8410
+  ],
+  "counts_file": "counts/turn_counts_edges.xml",
+  "expected_total": 1355,
+  "vehicles": 1355,
+  "hdv": 270,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_edges.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x10/test_x10_s8410.rou.xml --seed 8410",
+  "raw_sha256": "6b34195871f22bf51cd3138c93ce9e50a122c4eef070da572af710e260943174",
+  "sha256": "c67da0a73bacd1adaa1f090ff3f1006e861606e826a5a2b0552d7494c7d4c35d",
+  "created_utc": "2026-12-08T00:36:48Z"
+ },
+ "test/x12/test_x12_s8501.rou.xml": {
+  "set": "test",
+  "load": "x12",
+  "seeds": [
+   8501
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x12/test_x12_s8501.rou.xml --seed 8501",
+  "raw_sha256": "2b3ef69a164b6cbf3a2372d3bc5df847aae58044d63770e41e91d81fe63eeb94",
+  "sha256": "e758df648fb64b5dd1e57f11d76bae454848169ce0c083061533bac3c3082722",
+  "created_utc": "2026-12-08T00:36:49Z"
+ },
+ "test/x12/test_x12_s8502.rou.xml": {
+  "set": "test",
+  "load": "x12",
+  "seeds": [
+   8502
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x12/test_x12_s8502.rou.xml --seed 8502",
+  "raw_sha256": "645848a8c227da4a23c23b513987cf389b340b081dbd3198a0bff875ec10b52f",
+  "sha256": "f834bfb02ff98680c7ff9f9730c80a625eb0ab3f85c5d42ddc321682738e0f24",
+  "created_utc": "2026-12-08T00:36:49Z"
+ },
+ "test/x12/test_x12_s8503.rou.xml": {
+  "set": "test",
+  "load": "x12",
+  "seeds": [
+   8503
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x12/test_x12_s8503.rou.xml --seed 8503",
+  "raw_sha256": "2ef4f80a213e652ec3cb485fb2931ddf1aa3fe6ba3c2fbdbf456fd0894324ef2",
+  "sha256": "df77f8b734c58b263261132898cda8acb5201c5af297c1f543ccb3484b1bb1b8",
+  "created_utc": "2026-12-08T00:36:50Z"
+ },
+ "test/x12/test_x12_s8504.rou.xml": {
+  "set": "test",
+  "load": "x12",
+  "seeds": [
+   8504
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x12/test_x12_s8504.rou.xml --seed 8504",
+  "raw_sha256": "d1cf7ae300de22272bc4dfc4c672375740961315dba7e9a9f27b2191fc27d0ba",
+  "sha256": "cd6f2ea840cd0e0257a6be3a428546da591cf1613469f1a961d5e464bc14aedb",
+  "created_utc": "2026-12-08T00:36:51Z"
+ },
+ "test/x12/test_x12_s8505.rou.xml": {
+  "set": "test",
+  "load": "x12",
+  "seeds": [
+   8505
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x12/test_x12_s8505.rou.xml --seed 8505",
+  "raw_sha256": "c70c62d3bb2e0d1b9e4d6f1981d5182f3fc300755fb2b5eea0ffa024a2de3e60",
+  "sha256": "3aeb906915429d403f64fa72c7117b5a67e4dd934b84f7eef93d16d727abafd1",
+  "created_utc": "2026-12-08T00:36:51Z"
+ },
+ "test/x12/test_x12_s8506.rou.xml": {
+  "set": "test",
+  "load": "x12",
+  "seeds": [
+   8506
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x12/test_x12_s8506.rou.xml --seed 8506",
+  "raw_sha256": "5cdbe7ded7dad65d2c8c96978667484f3e4cc6f02abe231a7fbf927c3e959dea",
+  "sha256": "641a9f991dfc86697ecad5eee4c268c4308f2bb721b539b209b1c7cddf4df9ee",
+  "created_utc": "2026-12-08T00:36:52Z"
+ },
+ "test/x12/test_x12_s8507.rou.xml": {
+  "set": "test",
+  "load": "x12",
+  "seeds": [
+   8507
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x12/test_x12_s8507.rou.xml --seed 8507",
+  "raw_sha256": "11d48c0de57344d0d6802d6153a6a380627085a7fb7694fbfa337c38ea8e9380",
+  "sha256": "f1f423846cfde6eb4e98b4d171ee18061aee9b6a1ebbc52416946061a264f3a8",
+  "created_utc": "2026-12-08T00:36:53Z"
+ },
+ "test/x12/test_x12_s8508.rou.xml": {
+  "set": "test",
+  "load": "x12",
+  "seeds": [
+   8508
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x12/test_x12_s8508.rou.xml --seed 8508",
+  "raw_sha256": "8fe6f380e736039f0ba2aeab0459b8e539fda31b8269ad3d9c9a3d440e2aed16",
+  "sha256": "f292bbb01bfdf5c0de73a434f30a0cd2a6126e9ed2ddc2b03937bc0b895d933a",
+  "created_utc": "2026-12-08T00:36:53Z"
+ },
+ "test/x12/test_x12_s8509.rou.xml": {
+  "set": "test",
+  "load": "x12",
+  "seeds": [
+   8509
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x12/test_x12_s8509.rou.xml --seed 8509",
+  "raw_sha256": "5432203d404509896befb53803a8816a354ae53c1abed828efa4b588e3ac76de",
+  "sha256": "c5391cc495a7f9ce84bf4e1b25295526318289fbebefc3ead76e7092bb8086c7",
+  "created_utc": "2026-12-08T00:36:54Z"
+ },
+ "test/x12/test_x12_s8510.rou.xml": {
+  "set": "test",
+  "load": "x12",
+  "seeds": [
+   8510
+  ],
+  "counts_file": "counts/turn_counts_12.xml",
+  "expected_total": 1626,
+  "vehicles": 1626,
+  "hdv": 326,
+  "hdv_rule": "round(0.2 n) per movement, random.Random(seed)",
+  "car_following": "Krauss",
+  "sumo_version": "1.26.0",
+  "command": "python %SUMO_HOME%/tools/routeSampler.py -r C:/Work/video-to-sumo-rl_new/release_v2/network/candidate.rou.xml -t C:/Work/video-to-sumo-rl_new/release_v2/counts/turn_counts_12.xml -o C:/Work/TrafficVideos_RL2/article3/demand/work/test/x12/test_x12_s8510.rou.xml --seed 8510",
+  "raw_sha256": "7ffde6d0d86fa381de7cbf6ec163e5ffef02ec31957d6264bcb914ddaa0c4736",
+  "sha256": "a8dce85bc9e6285c1c0fe11ba2b7ab1b784a248633fd43a880e273521f973bdc",
+  "created_utc": "2026-12-08T00:36:54Z"
+ }
+}

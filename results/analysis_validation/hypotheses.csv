@@ -1,0 +1,5 @@
+hypothesis,load,n_runs,measure,csrd_t_mean,other_mean,difference,statistic,p,test,holm_reject,supported,runs_values,csrd_t_deadlocks
+H1,x1.0,5+5,co2_per_veh_g,194.2,197.6,-3.4,-0.299,0.7731,"Welch two-sided, T vs U",False,False,,
+H1,x1.2,5+5,co2_per_veh_g,185.77,184.61,1.16,0.202,0.8456,"Welch two-sided, T vs U",False,False,,
+H2,x1.0,5,"arrived_1800, CSRD-T - fixed, % demand",-10.1,,-10.1,-1.544,0.9013,"one-sided t, mean > -1 %",False,False,0.0; -4.3; -11.0; -32.5; -2.7,0
+H2,x1.2,5,"arrived_1800, CSRD-T - fixed, % demand",-6.07,,-6.07,-2.458,0.9651,"one-sided t, mean > -1 %",False,False,-13.5; -2.0; -6.8; -5.4; -2.6,0

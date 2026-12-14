@@ -1,0 +1,49 @@
+{
+ "source": "C:\\Work\\video-to-sumo-rl_new\\release_v2\\network",
+ "source_sha256": {
+  "nodes.nod.xml": "24c7a401412fb178c882ba921331879f8542d7b5b5eb65730a60cce779a6c62e",
+  "edges.edg.xml": "531c0c05dc99218428ce3d3170d57185a965a47482ebac169980225e3e15af9d",
+  "conn.con.xml": "1942e58c87314c4729886d9ab8a1aeff06bbee7cd0910e51145a861e43aa753e",
+  "tls.tll.xml": "5c9ae858fd6cab10a36f358c946bd6efeb591536335e89d4fa75d915e83cca3a"
+ },
+ "slope_deg": 3.8,
+ "sumo": "Eclipse SUMO sumo 1.26.0",
+ "check1_flat_equals_release": true,
+ "edge_length_m": 106.4,
+ "dz_nN_m": -7.067,
+ "check2_same_lane_lengths": true,
+ "check2_z_only": true,
+ "check3_slope_uphill": {
+  "nE_nC_0": 0.0,
+  "nE_nC_1": 0.0,
+  "nW_nC_1": 0.0,
+  "nW_nC_2": 0.0,
+  "nE_nC_2": 0.0,
+  "nN_nC_0": 3.802,
+  "nN_nC_1": 3.802,
+  "nN_nC_2": 3.802,
+  "nS_nC_0": 0.0,
+  "nS_nC_1": 0.0,
+  "nS_nC_2": 0.0,
+  "nW_nC_0": 0.0
+ },
+ "check3_slope_flat": {
+  "nE_nC_0": 0.0,
+  "nE_nC_1": 0.0,
+  "nW_nC_1": 0.0,
+  "nW_nC_2": 0.0,
+  "nE_nC_2": 0.0,
+  "nN_nC_0": 0.0,
+  "nN_nC_1": 0.0,
+  "nN_nC_2": 0.0,
+  "nS_nC_0": 0.0,
+  "nS_nC_1": 0.0,
+  "nS_nC_2": 0.0,
+  "nW_nC_0": 0.0
+ },
+ "check3_ok": true,
+ "sha256": {
+  "flat.net.xml": "a0c0972d863755195c51a669bccd0acf4289cbb27e08b7a948647e2d82b8264e",
+  "uphill.net.xml": "4fd8e5aaf0ae7b3c166b3764d070c38ab6aa905e3976eb633663989370a19694"
+ }
+}

@@ -1,0 +1,10 @@
+# Deviations from the frozen protocol
+
+The protocol (`protocol.md`) was frozen on 8 Dec 2026, before the first training run; its SHA-256 is in
+`protocol.sha256`. Every change after that is listed here with its date, the reason, and whether it was made
+before or after the test run.
+
+| Date | Change | Reason | Before / after the test run |
+|---|---|---|---|
+| 8 Dec 2026 | Exploratory diagnostic, outside the protocol: article 2's IDQN-wait (RESCO agent `IDQN`, observation `drq_norm1`, reward `wait_norm`) trained and validated on the same uphill twin, design, training files, seeds and episode count (`diag_wait.py`; `runs_diag/`, `results/diag/`). Exploratory measures on validation: CO₂ per inserted and per arrived vehicle (from `co2_total_kg`, `entries`, `arrived_1800`). Hypotheses H1, H2, their measures and the test set are unchanged; the diagnostic does not use the test set. | On validation the CSRD configurations served fewer vehicles than the fixed plan (x1.0: CSRD-T 88.3 %, CSRD-U 93.6 %, fixed plan 98.4 %), and CO₂ per demand vehicle is lower when fewer vehicles are inserted. The diagnostic separates the effect of the scenario from the effect of the reward. | Before |
+| 10 Dec 2026 | Decided after the validation results were sent, before the test run: (1) the test is run as frozen, with no change to the configurations, hypotheses or measures; (2) IDQN-wait (diagnostic of 8 Dec) is also evaluated on the test set, as an exploratory configuration (`diag_wait.py eval --set test`); (3) two exploratory measures beside `co2_per_veh_g`: CO₂ per vehicle arrived by 1800 s and CO₂ per vehicle-km (distance driven, `routeLength` of every tripinfo, unfinished vehicles included; new column `distance_km` from `a3lib.co2_by_class`, the CO₂ columns unchanged); (4) the hypothesis tests of section 1 and the exploratory comparisons are computed by `analysis.py`, written and checked on the validation set before the test. | `co2_per_veh_g` is lower when fewer vehicles are inserted; IDQN-wait is the only comparison where the reward alone differs. | Before |

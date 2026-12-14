@@ -1,0 +1,10 @@
+resco/
+.venv/
+__pycache__/
+runs/
+runs_diag/
+runs_smoke/
+runs_diag_smoke/
+out/
+demand/work/
+*.pt

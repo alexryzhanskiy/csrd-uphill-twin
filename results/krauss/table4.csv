@@ -1,0 +1,7 @@
+controller,setting,load,co2_g_per_veh_flat,co2_g_per_veh_uphill,s_beta_co2_pct,s_beta_co2_pct_mean_of_files,delay_s_per_veh_flat,delay_s_per_veh_uphill,s_beta_delay_pct,files
+Fixed plan,fixed,x1.0,195.5,203.4,4.05,4.05,108.9,108.9,0.0,10
+Fixed plan,fixed,x1.2,212.0,219.6,3.57,3.57,211.8,211.8,0.0,10
+MaxPressure,mp_field_h4,x1.0,163.2,168.5,3.23,3.23,66.1,66.1,0.0,10
+MaxPressure,mp_field_h2,x1.2,190.9,197.2,3.26,3.26,153.5,153.5,0.0,10
+MaxPressure-RT,mp_rt_field_h0,x1.0,160.3,165.3,3.14,3.13,62.6,62.6,0.0,10
+MaxPressure-RT,mp_rt_field_h0,x1.2,203.9,211.2,3.57,3.56,192.4,192.4,0.0,10
